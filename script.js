@@ -20,6 +20,7 @@ function setMenu() {
   var ulAnc = document.getElementById("menuAnc");
   var ulMat = document.getElementById("menuMat");
   var ulMon = document.getElementById("menuMon");
+  var ulDae = document.getElementById("menuDae");
   var ulDra = document.getElementById("menuDra");
   
   var currentUrl = window.location.pathname;
@@ -35,6 +36,9 @@ function setMenu() {
       break;
     case "/index_monster.html":
       ulMon.style.display = "block";
+      break;
+    case "/index_monster_daelkyr.html":
+      ulDae.style.display = "block";
       break;
     case "/index.html":
       ulSym.style.display = "block";
