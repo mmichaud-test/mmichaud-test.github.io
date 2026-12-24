@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Calendrier de campagne 998</title>
+<meta name="claude:search" content="Calendrier jour par jour d'une campagne Pathfinder dans Eberron, de Dravago au 14 Lharvion 998 YK. Trois grilles de mois de 28 jours (Sul à Sar) avec, pour chaque jour, un résumé très court des événements du groupe et, en couleur distincte, ceux vécus par Belynn avant qu'elle rejoigne le groupe. Sorte de journal de campagne ou chronologie de sessions de jeu de rôle.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf9,#121615);--card:light-dark(#ffffff,#1b2120);--ink:light-dark(#1d1f1e,#e8ece9);--mute:light-dark(#6b716e,#98a19d);--line:light-dark(#dfe2df,#2c3432);--grp:light-dark(#2f6b4f,#7fc6a2);--bel:light-dark(#6b3fa0,#c4a3ef);--grpbg:light-dark(#e8f3ec,#1d3329);--belbg:light-dark(#f1eafa,#2b2238);--empty:light-dark(#f2f3f1,#171c1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1340px;margin:auto}
+h1{font:700 clamp(30px,4.6vw,48px)/1.05 Cinzel,Georgia,serif;margin:0 0 10px}
+.lede{max-width:70ch;margin:0 0 18px;color:var(--mute)}
+.key{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px;margin-bottom:8px}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.scroll{display:flex;gap:8px;overflow-x:auto;margin:18px 0 6px;padding-bottom:4px}
+.scroll a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+.scroll a:focus-visible{outline:2px solid var(--grp);outline-offset:2px}
+h2{font:700 clamp(24px,3vw,32px)/1.1 Cinzel,Georgia,serif;margin:36px 0 4px}
+.sub{color:var(--mute);margin:0 0 12px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wd{font-size:13px;color:var(--mute);font-weight:700;padding:0 4px 2px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;min-height:108px;display:flex;flex-direction:column;gap:5px}
+.day.none{background:var(--empty);border-color:transparent}
+.num{font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:baseline}
+.num small{font-weight:500;color:var(--mute);font-size:13px}
+.ev{font-size:14px;line-height:1.3;border-radius:5px;padding:4px 6px}
+.g{background:var(--grpbg);border-left:3px solid var(--grp)}
+.b{background:var(--belbg);border-left:3px solid var(--bel)}
+.ev em{font-style:normal;font-weight:700}
+.last{outline:2px solid var(--grp);outline-offset:1px}
+.foot{color:var(--mute);font-size:14px;margin-top:28px;max-width:80ch}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.wd{display:none}.day{min-height:0;flex-direction:row;align-items:flex-start;gap:10px}.day.none{display:none}.num{flex:none;width:58px;flex-direction:column}.evs{display:flex;flex-direction:column;gap:5px;flex:1}}
+@media(min-width:761px){.evs{display:contents}.num small{display:none}}
+</style>
+<div class="band">
+<h1>Calendrier de la campagne, 998 YK</h1>
+<p class="lede">Chaque jour depuis la mort de Pietro, mi-Dravago, jusqu’au 14 Lharvion, résumé en quelques mots d’après les notes de campagne. Les mois d’Eberron ont 28 jours et commencent toujours un Sul.</p>
+<div class="key"><span><i class="sw" style="background:var(--grp)"></i>Le groupe (Marlo, Tobin, Zarok, puis Belynn)</span><span><i class="sw" style="background:var(--bel)"></i>Belynn, avant de rejoindre le groupe le 9 Nymm</span></div>
+<nav class="scroll" id="nav"></nav>
+<div id="cal"></div>
+<p class="foot">Date approximative : la mort de Pietro (vers le 17 Dravago).</p>
+</div>
+<script>
+{
+const WD=["Sul","Mol","Zol","Wir","Zor","Far","Sar"];
+const M=[
+ {id:"dravago",n:"Dravago",d:{
+  17:[["g","<em>Mistveil :</em> Pietro sacrifié (date approx.)"]],
+  23:[["g","<em>Gatherhold :</em> Po mène Marlo à Tobin et Zarok"]],
+  24:[["g","Le Conseil des shamans s’éternise, départ décidé"],["b","Départ d’Atur"]],
+  25:[["g","Départ du clan vers le nord"],["b","Érast, rencontre de Jacob"]],
+  26:[["g","Tobin commémore Aureon"],["b","Mistveil : Vassili et ses goules"]],
+  27:[["g","Route calme"],["b","Octavia, Grégory, Vladimir"]],
+  28:[["g","Route calme"],["b","Meurtre d’Octavia, fuite de Vassili"]]}},
+ {id:"nymm",n:"Nymm",d:{
+  1:[["g","Route calme"],["b","Boris arrive ; enterrement d’Octavia et Pietro"]],
+  2:[["g","Terres du clan, puis Mistveil : compsognathus, Vladimir, tombes vides"],["b","Quitte Mistveil, Érast le soir"]],
+  3:[["g","<em>Érast :</em> charrette vers Atur, message à Belynn"],["b","Train Érast → Atur (24 h)"]],
+  4:[["g","Route : Vom"],["b","Atur, la comtesse ; nuit à la Bibliothèque de Korth"]],
+  5:[["g","Route : Vulyar"],["b","Déjeuner avec Boris, retour à Atur"]],
+  6:[["g","Route vers Vedykar"],["b","Soirée d’honneur, Aryn ; nuit dans la bibliothèque"]],
+  7:[["g","Route vers Vedykar"],["b","Traducteur trouvé (Briks), soirée avec Aryn"]],
+  8:[["g","Olaf le ghoul ; arrivée à Atur, Belynn introuvable"],["b","Soirée avec Aryn"]],
+  9:[["g","<em>Rencontre de Belynn.</em> Académie ; Bois-Bouleau, Ché et Iri sauvés"]],
+  10:[["g","Retour à Atur, récompense de Toli ; Vieux Os"]],
+  11:[["g","Point sur l’enquête ; train Atur → Korth"]],
+  12:[["g","Départ de Korth sur la Pieuvre Noire"]],
+  13:[["g","En mer (fin de l’éclipse d’Astilabor)"]],
+  14:[["g","En mer"]],
+  15:[["g","Attaque des draugr ; ils sont enterrés sur la berge"]],
+  16:[["g","En mer"]],
+  17:[["g","En mer"]],
+  18:[["g","<em>Flamekeep :</em> Tura d’Ghallanda ; la Flamme grandit pour Tobin"]],
+  19:[["g","Départ vers Colline ; Balmara. Tobin revient à Aureon"]],
+  20:[["g","<em>Traelyn :</em> Lycia sauvée d’un dolgrim"]],
+  21:[["g","Ruines de Kruuth Tor, tambour de Tobin, effondrement"]],
+  22:[["g","Train Orien puis cheval vers Marketplace"]],
+  23:[["g","Marketplace : Tham Amakiir ; nuit dehors"]],
+  24:[["g","<em>Colline :</em> parents de Zarok, Mateo, cercle rituel"]],
+  25:[["g","Retour au cercle avec Mateo ; tour Vangard ; niveau 2"]],
+  26:[["g","Message de William ; départ ; embuscade de mercenaires"]],
+  27:[["g","Sword Keep : butin vendu"]],
+  28:[["g","Route vers Goodberry, nuit dehors"]]}},
+ {id:"lharvion",n:"Lharvion",d:{
+  1:[["g","<em>Goodberry :</em> passage en bateau négocié"]],
+  2:[["g","Départ en bateau à 4 h"]],
+  3:[["g","En bateau"]],
+  4:[["g","<em>Starilaskur :</em> Loup-Garou Brelandais ; rêve de la mère de Marlo"]],
+  5:[["g","Enclave Cannith (Cedrick Affelgn) ; coroner Kilian"]],
+  6:[["g","Ruelle Cent Chagrins ; contrat Orien, route vers Molstep"]],
+  7:[["g","Cartographie, jour 1"]],
+  8:[["g","Cartographie, jour 2 ; mise en garde du chasseur"]],
+  9:[["g","Cartographie, jour 3 ; witch warg abattu"]],
+  10:[["g","Cartographie, jour 4"]],
+  11:[["g","<em>Nowhere :</em> cartes et tête du warg, 220 gp"]],
+  12:[["g","Train Nowhere → Wroat ; Tobin retrouve Ald et Benek"]],
+  13:[["g","<em>Wroat :</em> Wayfinders ; Cheyenne et ses gnolls vaincus ; nuit à Thalweg"]],
+  14:[["g","Prime de 100 gp ; coffre du « X » (médaillon de Boldrei) ; 1000 gp chez Kundarak à Wroat"]]}}
+];
+const lastM=2,lastD=14;
+const nav=document.getElementById('nav'),cal=document.getElementById('cal');
+nav.innerHTML=M.map(m=>`<a href="#${m.id}">${m.n}</a>`).join('');
+cal.innerHTML=M.map((m,mi)=>{
+ const ks=Object.keys(m.d).map(Number);const span=`${Math.min(...ks)} au ${Math.max(...ks)} ${m.n}`;
+ let h=`<h2 id="${m.id}">${m.n} 998</h2><p class="sub">${ks.length} jours notés, du ${span}</p><div class="grid">`+WD.map(w=>`<div class="wd">${w}</div>`).join('');
+ for(let d=1;d<=28;d++){const e=m.d[d];const cls=(e?'day':'day none')+(mi==lastM&&d==lastD?' last':'');
+  h+=`<div class="${cls}"><div class="num">${d}<small>${WD[(d-1)%7]}</small></div><div class="evs">${(e||[]).map(([c,t])=>`<div class="ev ${c}">${t}</div>`).join('')}</div></div>`}
+ return h+'</div>'}).join('');
+}
+</script>
+
+</body></html>
