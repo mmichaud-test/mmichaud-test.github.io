@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+	  <meta charset="UTF-8">
+      <style>
+         /* Fonts */
+         @import url('https://fonts.googleapis.com/css?family=Eczar:800|Roboto+Condensed|Tauri|Teko:500|Changa+One|Gelasio|DM+Serif+Text:400i&display=swap'); /* Loads fonts from Google Web Fonts. Add additional @import if you license web fonts from elsewhere (such as from Monotype) */
+         .info_logo {
+         display: inline-block;
+         width: 50px;
+         height: 50px;
+         background-image: url(./style/info_logo.png);
+         }
+         .info_logo.lore{
+         background-position: -8px -1px;
+         }
+         .info_logo.advi{
+         background-position: -8px -60px;
+         }
+         .info_logo.loca{
+         background-position: -8px -117px;
+         }
+         .info_logo.creat{
+         background-position: -8px -176px;
+         }
+         .info_logo.rewa{
+         background-position: -8px -237px;
+         }
+         img.monster{
+         position:absolute;
+         z-index:9999!important;
+         }
+		 S0A{
+		  display: inline-block;
+		  background-image: url("./style/0A.png");
+		  background-size: contain;
+		  height: 14px;
+		  width: 14px;
+		  position:relative;
+		  top:1px;
+		  margin-top:-1px;
+		 }
+		S1A{
+		  display: inline-block;
+		  background-image: url("./style/1A.png");
+		  background-size: contain;
+		  height: 14px;
+		  width: 14px;
+		  position:relative;
+		  top:1px;
+		  margin-top:-1px;
+		}
+		S2A{
+		  display: inline-block;
+		  background-image: url("./style/2A.png");
+		  background-size: contain;
+		  height: 22px;
+		  width: 22px;
+		  position:relative;
+		  top:5px;
+		  margin-top:-8px;
+		}
+		S3A{
+		  display: inline-block;
+		  background-image: url("./style/3A.png");
+		  background-size: contain;
+		  height: 28px;
+		  width: 28px;
+		  position:relative;
+		  top:8px;
+		  margin-top:-8px;
+		}
+		SRA{
+		  display: inline-block;
+		  background-image: url("./style/RA.png");
+		  background-size: contain;
+		  height: 14px;
+		  width: 14px;
+		  position:relative;
+		  top:1px;
+		  margin-top:-1px;
+		}
+      </style>
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.1/css/all.css" integrity="sha384-O8whS3fhG2OnA5Kas0Y9l3cfpmYjapjI0E4theH4iuMD+pLhbf6JI0jIMfYcK3yZ" crossorigin="anonymous">
+      <link rel="stylesheet" href="./style/style.css" >
+	  <title>Kashrishi - Eberron Pathfinder 2E Remastered</title>
+	  <script src="./script.js"></script>
+   </head>
+   <body>
+      <div class="col-xs-12">
+         <div class="phb" style="display:none;"></div>		 
+         <div class="phb" id="p2"></div>
+				<!-- Kashrishi -->
+		<div class="phb" id="p3">
+		 <section>
+			<section>
+			<h1>Kashrishi</h1>
+			<div class="wide flavor subtitle">Quiet and sturdy, with horns of living crystal, kashrishi make their homes in remote places. Their psychic gifts make them natural empaths, but the endless thoughts of their neighbors can weigh on them.</div>
+			<p>Kashrishi come from the lands along the northern Obari Ocean. They look like bipedal rhinoceroses the size of a halfling, sometimes with an insect-like feature or two. Quick physical evolution and inborn psychic power let them adapt to almost any home.</p>
+			<p>Many people think they share a hive mind. In truth, they are empaths who sense the feelings and impulses of anyone nearby. Strangers may believe a kashrishi is reading their thoughts or steering the talk, but those who know them well prize their insight and gentle diplomacy.</p>
+			<p>Their minds also give them unusual control over their bodies, and a new feature can appear within a single generation. They usually cultivate it on purpose, to cope with a change in climate or a threat to their food, and often borrow from the creatures that thrive around them, such as the rhinoceros beetle or the giant water bug.</p>
+			<p>If you want a striking character who wields the occult powers of the mind and makes friends easily, you should play a kashrishi.</p>
+			<h3>You Might...</h3>
+			<ul>
+				<li>Flinch at people who are loud, dramatic, or overcome by emotion.</li>
+				<li>Seek out the calm of far islands, treetops, and caves.</li>
+				<li>Look after your more excitable companions like a parent.</li>
+			</ul>
+			<h3>Others Probably...</h3>
+			<ul>
+				<li>Underrate how strong and tough you are.</li>
+				<li>Think you are distant, when you are really absorbing cues they never notice.</li>
+				<li>Appreciate your patience and your insight.</li>
+			</ul>
+			<div class="column-break"></div>
+			<h3>Physical Description</h3>
+			<p>Kashrishi are short, broad, and remarkably strong for their size. All have crystalline horns, in many arrangements. The most common, the xyloshi, bear one large horn and one to three smaller ones, lined up from the tip of the nose to the brow.</p>
+			<p>Most have sandy or gray skin, though it can echo the sapphire, ruby, or emerald of their horns. Those with a close bond to a creature of their homeland may take on its colors or patterns. Stories even tell of kashrishi with butterfly wings, but none has been seen in the Impossible Lands for at least a century.</p>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kashrishi -->
+
+		<!-- Kashrishi -->
+		<div class="phb" id="p4">
+		 <section>
+			<section>
+			<h3>Society</h3>
+			<p>Small as they are, kashrishi hide poorly. Their horns tend to glow when they use their magic, and they grow up among adults who can find them by their feelings alone. Most become honest and kind, with enough tact to spare others an unpleasant emotion.</p>
+			<p>They have no real notion of charity, because caring for everyone around them is simply how they live. Cruelty or neglect troubles every kashrishi nearby. They love team games, trivia, and card games full of bluffs, which test how well they can guard their minds. Few will gamble with outsiders, since their gifts raise awkward questions.</p>
+			<p>Kashrishi usually have one partner, with no general preference as to gender. For them, the deepest intimacy is to open their mind fully to another, and some believe psychic communication should be kept for those moments.</p>
+			<p>Small groups live on Jalmeray, with larger communities on the islands around it. Old stories tell of a hard voyage across the Obari Ocean to escape a forgotten disaster. They have no natural enemies and welcome pirates and merchants alike, but no one may bring a conflict into their homes. Captains on the run and fugitives in search of a new life both know it.</p>
+			<h3>Beliefs</h3>
+			<p>Empathy and close communities make most kashrishi kind almost by instinct. Few care much for religion. Some honor Desna as the Crystal Butterfly and ask her to light a lost child’s way home. Others revere Besmara as mistress of sea monsters and storms, with little thought for her piracy.</p>
+			<h3>Names</h3>
+			<p>Every kashrishi mind has a unique “fingerprint,” and among themselves they share it psychically as a name. Those who travel with other peoples often choose a descriptive name their companions can say and remember.</p>
+			<p><b>Sample Names</b> Climber, Firehorn, Guardian, Healer, Lantern, Mother, Scout, Softhand, Tempest, Warrior</p>
+			<div class="column-break"></div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>Kashrishi Adventurers</h5>
+				<p><br/>Most kashrishi are happy at home. Those who become adventurers are often forced to it: pressed into service by pirates or carried off by a storm. Some lethoci and trogloshi leave by choice to found a colony, and an overcrowded island can push anyone to go.</p><p>They make natural bards, champions, and psychics. Typical backgrounds include artist, emissary, fortune teller, and herbalist.<br/><br/></p>
+			  </section>
+			</div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>Kashrishi Guests</h5>
+				<p><br/>Visitors are always welcome, yet a village often sighs with relief when a large crew leaves. Few people think to shield their minds, so a polite ship’s company can feel as noisy as a barge of rowdy pirates.<br/><br/></p>
+			  </section>
+			</div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>Kashrishi and Religion</h5>
+				<p><br/>A kashrishi can worship any god, and many lean toward those of Jalmeray. Most feel no need to. Religion often brings a community care, shared values, and a place to gather, and their psychic bonds already provide nearly all of that.<br/><br/></p>
+			  </section>
+			</div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>Thoughts on Kashrishi</h5>
+				<p><br/>Beyond Jalmeray, few people know kashrishi exist. Strangers may take one for a magical experiment or a visitor from another plane. This can put them in danger among fearful villagers, though their diplomacy usually gets them out in time.<br/><br/></p>
+			  </section>
+			</div>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kashrishi -->
+
+		<!-- Kashrishi -->
+		<div class="phb" id="p5">
+			 <section id="wide-page-format">
+				   <section>
+					  <div class="wide widepage">
+						 <section>
+							<div class="widebar">
+							   <section>
+			<h2>Empathic Sense</h2>
+			<p>You get a vague sense of the current emotional state of others within 15 feet of you: a general feeling of happiness, anger, or fear, without specific details. With someone you share an emotional bond with, touch can make this sense more detailed, and more so the stronger the bond.</p>
+			<p>This also functions as an imprecise sense that alerts you to the presence, but not the precise location, of non-mindless creatures within the area. You gain a +2 circumstance bonus on Perception checks to Sense Motive against non-mindless creatures within the area.</p>
+			<h2>Glowing Horn</h2>
+			<p>Your horn glows softly in response to psychic energy. It sheds dim light in a 10-foot emanation until the start of your next turn whenever you use an occult action you gained from an ancestry feat, cast an innate occult spell, or Cast a Spell that has the mental trait.</p>
+			<h2>Kashrishi Heritages</h2>
+			<p>Your heritage reflects how your people evolved to suit their chosen home. Choose one of the following kashrishi heritages at 1st level.</p>
+			<h3>Athamasi</h3>
+			<p>You have a small second pair of arms made for climbing and hanging from trees. They can’t hold or retrieve objects, but they let you Climb or Grab an Edge even if one or both of your primary hands are full. You aren’t off-guard while Climbing.</p>
+			<h3>Lethoci</h3>
+			<p>Your family is adapted to seashores or to inland ponds and lakes. You gain a +2 circumstance bonus to Athletics checks to Swim. If you critically fail an Athletics check to Swim, you get a failure instead.</p>
+			<h3>Nascent</h3>
+			<p>Most kashrishi finish adapting by adulthood, but some of your potential is still waiting. You gain a 1st-level kashrishi ancestry feat for which you meet the prerequisites, if any.</p>
+			<h3>Trogloshi</h3>
+			<p>You are made for lightless jungles and deep caves, with soft, unpigmented flesh and very clear horns. You gain the Crystal Luminescence ancestry feat.</p>
+			<h3>Xyloshi</h3>
+			<p>Strong neck muscles make your facial horn a tool or a weapon. You gain a horn unarmed attack that deals 1d6 piercing damage. Your horn is in the brawling group and has the finesse and unarmed traits.</p>
+							   </section>
+							</div>
+						 </section>
+						 <section>
+							<div class="thinbar rule" style="font-size:1em;">
+							   <section>
+								  <h3>RARITY</h3>
+								  Rare<br/><br/>
+								  <h3>HIT POINTS</h3>
+								  8<br/><br/>
+								  <h3>SIZE</h3>
+								  Small<br/><br/>
+								  <h3>SPEED</h3>
+								  25 feet<br/><br/>
+								  <h3>ATTRIBUTE BOOSTS</h3>
+								  Constitution<br/>
+								  Free<br/><br/>
+								  <h3>LANGUAGES</h3>
+								  Common<br/>
+								  Kashrishi<br/>
+								  Additional languages equal to your Intelligence modifier (if it’s positive). Choose from Draconic, Empyrean, Fey, Petran, Thalassic, and any other languages to which you have access (such as the languages prevalent in your region).<br/><br/>
+								  <h3>TRAITS</h3>
+								  Humanoid<br/>
+								  Kashrishi
+							   </section>
+							</div>
+						 </section>
+					  </div>
+				   </section>
+				   <section>
+					  <div class="pageNumber auto"></div>
+				   </section>
+			 </section>
+		</div>
+		<!-- Kashrishi -->
+
+		<!-- Kashrishi -->
+		<div class="phb" id="p6">
+		 <section>
+			<section>
+			<h2>Kashrishi feats</h2>
+			<p>The following feats are available to kashrishi characters.</p>
+			<h6 style="break-after:avoid;">1st level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Community Knowledge <SRA></SRA>
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Concentrate</div>
+				<div class="tag">Kashrishi</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per hour</div>
+				<div class="rule trigger">You attempt a skill check requiring 3 actions or fewer</div>
+			  </div>
+			  <div class="rule">
+				You reach for the psychic echoes of your ancestors and community and let their experience guide you. You gain a +2 status bonus on the triggering skill check.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Crystal Luminescence <S1A></S1A>
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Concentrate</div>
+				<div class="tag">Kashrishi</div>
+				<div class="tag">Light</div>
+			  </div>
+			  <div class="rule">
+				Your horn shines with colored light, casting bright light in a 20-foot emanation (and dim light for the next 20 feet). It can be any color; blue and purple are the most common, except among trogloshi, who usually shed white. The light goes out when you take this action again or fall unconscious.<br><br>If something would activate your glowing horn while this light is active, the radius of the bright light and of the dim light each increase by 10 feet until the start of your next turn. This isn’t cumulative.
+			  </div>
+			  <div class="rule" style="border-top: 1px solid #000000;"><b>Special</b> If you have the trogloshi heritage, you can select this feat a second time, in addition to gaining it from your heritage. If you do, the area becomes a 40-foot emanation (and dim light for the next 40 feet), and you can use Crystal Luminescence as a free action the first time you use it on each of your turns.</div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Emotional Partitions
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="rule">
+				You have built walls in your mind that filter out harmful emotions. You gain a +1 circumstance bonus on saving throws against emotion effects. If you roll a success on a saving throw against an emotion effect, you get a critical success instead.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div class="column-break"></div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Mental Sustenance
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="rule">
+				Your mind can sustain your body. You need only a single serving of food and water each week to avoid starvation or dehydration. You can hold your breath for an additional 5 rounds before running out of air.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Open Mind
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="rule">
+				You can tap the power of your mind. Choose one cantrip from the occult spell list. You can cast it as an occult innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Puncturing Horn
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="rule">
+				Most kashrishi use their horns to crack fruit or focus their powers. You have trained yours for battle. You gain a horn unarmed attack that deals 1d6 piercing damage. Your horn is in the brawling group and has the finesse and unarmed traits.
+			  </div>
+			  <div class="rule" style="border-top: 1px solid #000000;"><b>Special</b> If you have the xyloshi heritage, your horn instead deals 1d8 piercing damage.</div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Scuttle Up
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">athamasi or xyloshi</div>
+			  </div>
+			  <div class="rule">
+				Life at home means scaling cave walls or tree trunks. You gain a climb Speed of 10 feet.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Tough Skin
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">lethoci heritage or xyloshi heritage</div>
+			  </div>
+			  <div class="rule">
+				Your skin is medium armor in the plate armor group. It grants a +4 item bonus to AC and has a Dexterity cap of +1, a check penalty of <span style="white-space:nowrap;">–2</span>, a Speed penalty of –5 feet, a Strength value of +3, and the comfort trait. You can never wear other armor or remove your hide, but you can etch armor runes onto it.<br><br>If you’re a lethoci, your hide also makes you more buoyant: you can Swim across the surface of even turbulent water without attempting an Athletics check.
+			  </div>
+			  <div class="rule" style="border-top: 1px solid #000000;"><b>Special</b> You can take this feat only at 1st level, and you can’t retrain into this feat.</div>
+			</section>
+			<br/>
+			</div>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kashrishi -->
+
+		<!-- Kashrishi -->
+		<div class="phb" id="p7">
+		 <section>
+			<section>
+			<h6 style="break-after:avoid;">5th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Empathic Calm
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="rule">
+				Once per day, you can cast either <em>calm</em> or <em>sanctuary</em> as an innate occult spell, heightened to half your level rounded up.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Fighting Horn
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Puncturing Horn or xyloshi</div>
+			  </div>
+			  <div class="rule">
+				Your mind slowly reshapes your horn. Choose two of the following weapon traits: disarm, grapple, shove, and trip. Your horn gains the chosen traits.
+			  </div>
+			  <div class="rule" style="border-top: 1px solid #000000;"><b>Special</b> You can take this feat a second time, adding the traits you didn’t choose the first time.</div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Skilled Climber
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">athamasi or xyloshi</div>
+			  </div>
+			  <div class="rule">
+				Vertical surfaces hardly slow you. You gain a climb Speed of 10 feet. If you also have the Scuttle Up ancestry feat, your climb Speed increases to your land Speed when climbing trees or cavern walls.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Unlock Secret
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Open Mind</div>
+			  </div>
+			  <div class="rule">
+				You reach deeper into your psychic potential. Choose a 1st-rank occult spell, either a common spell or another to which you have access. You can cast that spell once per day as an innate occult spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Well of Potential <S1A></S1A>
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+				<div class="rule prereq">focus pool, at least one innate spell from a kashrishi heritage or ancestry feat that shares a tradition with at least one of your focus spells</div>
+			  </div>
+			  <div class="rule">
+				Your mind holds deep reserves. You regain 1 Focus Point, up to your usual maximum.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div class="column-break"></div>
+			<h6 style="break-after:avoid;">9th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Fortified Mind
+			  <div class="label">FEAT 9</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="rule">
+				Your mind is hard to sway. When you would gain the fascinated or stupefied condition, you can attempt a DC 17 flat check. On a success, you don’t gain the condition.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Telekinetic Slip <SRA></SRA>
+			  <div class="label">FEAT 9</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+				<div class="rule trigger">Your turn begins, and you’re grabbed or restrained</div>
+			  </div>
+			  <div class="rule">
+				A thin shell of telekinetic force pushes out from your skin and loosens your enemy’s grip. You gain a +2 status bonus to checks to Escape from whatever has you grabbed or restrained. The bonus lasts until you’re no longer grabbed or restrained, or until you fall unconscious.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Transcendent Realization
+			  <div class="label">FEAT 9</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Unlock Secret</div>
+			  </div>
+			  <div class="rule">
+				You unlock still more of your mind’s potential. Choose a 3rd-rank occult spell, either a common spell or another to which you have access. You can choose a lower-rank spell heightened to 3rd rank. You can cast that spell once per day as an innate occult spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kashrishi -->
+
+		<!-- Kashrishi -->
+		<div class="phb" id="p8">
+		 <section>
+			<section>
+			<h6 style="break-after:avoid;">13th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Kashrishi Revivification <S0A></S0A>
+			  <div class="label">FEAT 13</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+				<div class="rule trigger">You have the dying condition and are about to attempt a recovery check</div>
+			  </div>
+			  <div class="rule">
+				You can use this feat even if you’re otherwise unable to act. Your psychic energy carries you past the limits of your body. You’re restored to 1 Hit Point, lose the dying and unconscious conditions, and can act normally on this turn. You gain or increase the wounded condition as normal for losing the dying condition.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Reimagine
+			  <div class="label">FEAT 13</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Transcendent Realization</div>
+			  </div>
+			  <div class="rule">
+				You can cast <em>dreaming potential</em> as an innate occult spell. You can target yourself with it as your last activity before falling asleep to receive its normal benefits and effects.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div class="column-break"></div>
+			<h6 style="break-after:avoid;">17th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Bend Space
+			  <div class="label">FEAT 17</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag uncommon">Uncommon</div>
+				<div class="tag">Kashrishi</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Transcendent Realization</div>
+			  </div>
+			  <div class="rule">
+				Space itself yields to your mind. You can cast <em>teleport</em> as an innate occult spell. You don’t need to touch creatures to target them with this spell, as long as they’re in range of your empathic sense.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Cleansing Light <S2A></S2A>
+			  <div class="label">FEAT 17</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Concentrate</div>
+				<div class="tag">Kashrishi</div>
+				<div class="tag">Light</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+			  </div>
+			  <div class="rule">
+				Your horn releases a burst of light that heals your allies and staggers your foes. You and all allies in a 20-foot emanation benefit from a 4th-rank <em>restoration</em> spell. All enemies within the emanation are dazzled until the end of your next turn.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<p style="font-size:.8em;text-align:left;">Rules adapted and reworded from <em>Pathfinder Lost Omens Impossible Lands</em>, pages 40–45, with Remaster terms. © Paizo Inc. Unofficial fan content, not published or endorsed by Paizo.</p>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kashrishi -->
+      </div>
+   </body>
+</html>

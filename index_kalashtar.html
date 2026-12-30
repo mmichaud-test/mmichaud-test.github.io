@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+	  <meta charset="UTF-8">
+      <style>
+         /* Fonts */
+         @import url('https://fonts.googleapis.com/css?family=Eczar:800|Roboto+Condensed|Tauri|Teko:500|Changa+One|Gelasio|DM+Serif+Text:400i&display=swap'); /* Loads fonts from Google Web Fonts. Add additional @import if you license web fonts from elsewhere (such as from Monotype) */
+         .info_logo {
+         display: inline-block;
+         width: 50px;
+         height: 50px;
+         background-image: url(./style/info_logo.png);
+         }
+         .info_logo.lore{
+         background-position: -8px -1px;
+         }
+         .info_logo.advi{
+         background-position: -8px -60px;
+         }
+         .info_logo.loca{
+         background-position: -8px -117px;
+         }
+         .info_logo.creat{
+         background-position: -8px -176px;
+         }
+         .info_logo.rewa{
+         background-position: -8px -237px;
+         }
+         img.monster{
+         position:absolute;
+         z-index:9999!important;
+         }
+		 S0A{
+		  display: inline-block;
+		  background-image: url("./style/0A.png");
+		  background-size: contain;
+		  height: 14px;
+		  width: 14px;
+		  position:relative;
+		  top:1px;
+		  margin-top:-1px;
+		 }
+		S1A{
+		  display: inline-block;
+		  background-image: url("./style/1A.png");
+		  background-size: contain;
+		  height: 14px;
+		  width: 14px;
+		  position:relative;
+		  top:1px;
+		  margin-top:-1px;
+		}
+		S2A{
+		  display: inline-block;
+		  background-image: url("./style/2A.png");
+		  background-size: contain;
+		  height: 22px;
+		  width: 22px;
+		  position:relative;
+		  top:5px;
+		  margin-top:-8px;
+		}
+		S3A{
+		  display: inline-block;
+		  background-image: url("./style/3A.png");
+		  background-size: contain;
+		  height: 28px;
+		  width: 28px;
+		  position:relative;
+		  top:8px;
+		  margin-top:-8px;
+		}
+		SRA{
+		  display: inline-block;
+		  background-image: url("./style/RA.png");
+		  background-size: contain;
+		  height: 14px;
+		  width: 14px;
+		  position:relative;
+		  top:1px;
+		  margin-top:-1px;
+		}
+      </style>
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.1/css/all.css" integrity="sha384-O8whS3fhG2OnA5Kas0Y9l3cfpmYjapjI0E4theH4iuMD+pLhbf6JI0jIMfYcK3yZ" crossorigin="anonymous">
+      <link rel="stylesheet" href="./style/style.css" >
+	  <title>Kalashtar - Eberron Pathfinder 2E Remastered</title>
+	  <script src="./script.js"></script>
+   </head>
+   <body>
+      <div class="col-xs-12">
+         <div class="phb" style="display:none;"></div>		 
+         <div class="phb" id="p2"></div>
+				<!-- Kalashtar -->
+		<div class="phb" id="p3">
+		 <section>
+			<section>
+			<h1>Kalashtar</h1>
+			<div class="wide flavor subtitle">Kalashtar are born of two natures: a human body and the spirit of a quori exile. They have never dreamed, and they know what hunts in the dreams of others.</div>
+			<p>Long ago, a small band of quori in Dal Quor, the Region of Dreams, turned from the darkness that ruled their people. Hunted for their beliefs, sixty-seven of them followed Taratai into the waking world. In the mountains of Adar, a monk named Hazgaal and his students took them in, body and soul. Human and spirit became one, and the first kalashtar opened their eyes.</p>
+			<p>That was eighteen centuries ago. Kalashtar are now born, not possessed. Each lineage shares a single quori spirit, spread thin among all its living members. It rarely speaks, but it lends them its strength, and sometimes its memories.</p>
+			<p>Their enemies followed. Other quori learned to wear human bodies too, and as the Inspired they rule the empire of Riedra. For over a thousand years they have besieged Adar.</p>
+			<p>If you want a character with a calm mind, an ancient enemy, and a voice within that is not quite their own, you should play a kalashtar.</p>
+			<h3>You Might...</h3>
+			<ul>
+				<li>Meditate each day to keep your two natures in balance.</li>
+				<li>Answer a thought before anyone has spoken it aloud.</li>
+				<li>Watch over your friends while they dream.</li>
+			</ul>
+			<h3>Others Probably...</h3>
+			<ul>
+				<li>Find you beautiful, serene, and a little unsettling.</li>
+				<li>Wonder whether you are reading their mind.</li>
+				<li>Take your talk of a war in dreams for a metaphor, or for madness.</li>
+			</ul>
+			<div class="column-break"></div>
+			<h3>Physical Description</h3>
+			<p>Kalashtar look human, and almost too graceful to be so. Most are a little taller than average, with slightly angular faces and calm, deliberate movements. Their hair, eyes, and skin are as varied as any human’s.</p>
+			<p>The difference shows when they draw on their power: a soft light rises in their eyes. Kalashtar who live among strangers learn to look away at that moment.</p>
+			<p>They sleep, but no dream comes. Many fill the quiet hours before dawn with meditation or slow martial exercises.</p>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kalashtar -->
+
+		<!-- Kalashtar -->
+		<div class="phb" id="p4">
+		 <section>
+			<section>
+			<h3>Society</h3>
+			<p>Most kalashtar live in Adar, a land of high mountains and hidden fortresses in Sarlona. There, children learn to meditate and fight almost as soon as they can walk, for the armies of Riedra are never far. In Khorvaire they form small, close communities in the great cities, the largest of them in Sharn.</p>
+			<p>Among themselves, they often talk mind to mind, and a room full of kalashtar can be silent and lively at once. With others they are warm but reserved. Friendship may show in no more than a wry smile.</p>
+			<h3>Beliefs</h3>
+			<p>Kalashtar worship no god. They follow the <b>Path of Light</b>, which seeks il-Yannah, the Great Light, through meditation and self-mastery. They believe that each act of compassion pushes back the darkness that rules Dal Quor, and that one day the Region of Dreams will change.</p>
+			<p><b>Popular Edicts</b> bring light to those in darkness, train your body and mind, protect the dreams of others</p>
+			<p><b>Popular Anathema</b> serve the Inspired, break or enslave a mortal soul, give in to despair</p>
+			<h3>Names</h3>
+			<p>Kalashtar names have three to five syllables that mix hard and hissing sounds. Most end with a suffix, often drawn from the lineage: -harath, -khad, -melk, or -tash for men, and -kashtai, -shana, -tari, or -vakri for women.</p>
+			<p><b>Sample Names</b> Dolkhad, Ishtash, Korvakri, Nashtari, Sorharath, Velshana</p>
+			<div class="column-break"></div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>Kalashtar Adventurers</h5>
+				<p><br/>Each kalashtar comes of age with a choice: live quietly as an exile, or take the fight to the darkness. Many choose the second.</p><p>They make natural bards, champions, clerics, monks, and psychics. Typical backgrounds include acolyte, emissary, fortune teller, herbalist, and martial disciple.<br/><br/></p>
+			  </section>
+			</div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>The Voice Within</h5>
+				<p><br/>The quori spirit is not a second mind you can talk with. It comes as a sudden instinct, a flash of memory, or a feeling that isn’t yours.</p><p>It lives in every member of the lineage at once. If the last of them dies, it is torn from the waking world.<br/><br/></p>
+			  </section>
+			</div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>The Dreaming Dark</h5>
+				<p><br/>Kalashtar warn of an enemy that moves through dreams and wears stolen faces. Few in Khorvaire believe them. To most people, Riedra is a distant and orderly empire, and its Inspired are gracious hosts.<br/><br/></p>
+			  </section>
+			</div>
+			<div class="smallsidebar" style="padding-bottom:0px;">
+			  <section>
+				<h5>Thoughts on Kalashtar</h5>
+				<p><br/>Most people take a kalashtar for a striking, slightly odd human. Those who learn the truth may fear for the privacy of their thoughts. Good manners help: never enter a mind uninvited, and say so early.<br/><br/></p>
+			  </section>
+			</div>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kalashtar -->
+
+		<!-- Kalashtar -->
+		<div class="phb" id="p5">
+			 <section id="wide-page-format">
+				   <section>
+					  <div class="wide widepage">
+						 <section>
+							<div class="widebar">
+							   <section>
+			<h2>Empathic Sense</h2>
+			<p>You get a vague sense of the current emotional state of others within 15 feet of you: a general feeling of happiness, anger, or fear, without specific details. With someone you share an emotional bond with, touch can make this sense more detailed, and more so the stronger the bond.</p>
+			<p>This also functions as an imprecise sense that alerts you to the presence, but not the precise location, of non-mindless creatures within the area. You gain a +2 circumstance bonus on Perception checks to Sense Motive against non-mindless creatures within the area.</p>
+			<h2>Dreamless</h2>
+			<p>You sleep, but you never dream. You are immune to effects that require the target to dream.</p>
+			<h2>Glowing Eyes</h2>
+			<p>Your eyes glow softly in response to psychic energy. They shed dim light in a 10-foot emanation until the start of your next turn whenever you use an occult action you gained from an ancestry feat, cast an innate occult spell, or Cast a Spell that has the mental trait.</p>
+			<h2>Kalashtar Heritages</h2>
+			<p>Where you grew up shaped you as much as the spirit you carry. Choose one of the following kalashtar heritages at 1st level.</p>
+			<h3>Adaran</h3>
+			<p>You were raised in the mountains of Adar, where every monastery is also a fortress, and you trained your body along with your mind. The damage die for your fist increases to 1d6 instead of 1d4. You don’t take a penalty when making a lethal attack with your fist or any other unarmed attack.</p>
+			<h3>City-Born</h3>
+			<p>You have spent most of your life among the peoples of Khorvaire, far from the eyes of the Inspired, and you have become a true citizen of your city. You gain the Adopted Ancestry general feat, choosing an ancestry common in the place where you were born.</p>
+							   </section>
+							</div>
+						 </section>
+						 <section>
+							<div class="thinbar rule" style="font-size:1em;">
+							   <section>
+								  <h3>RARITY</h3>
+								  Rare<br/><br/>
+								  <h3>HIT POINTS</h3>
+								  8<br/><br/>
+								  <h3>SIZE</h3>
+								  Medium<br/><br/>
+								  <h3>SPEED</h3>
+								  25 feet<br/><br/>
+								  <h3>ATTRIBUTE BOOSTS</h3>
+								  Wisdom<br/>
+								  Free<br/><br/>
+								  <h3>LANGUAGES</h3>
+								  Common<br/>
+								  Quor<br/>
+								  Additional languages equal to your Intelligence modifier (if it’s positive). Choose from any common languages to which you have access (such as the languages prevalent in your region).<br/><br/>
+								  <h3>TRAITS</h3>
+								  Humanoid<br/>
+								  Kalashtar
+							   </section>
+							</div>
+						 </section>
+					  </div>
+				   </section>
+				   <section>
+					  <div class="pageNumber auto"></div>
+				   </section>
+			 </section>
+		</div>
+		<!-- Kalashtar -->
+
+		<!-- Kalashtar -->
+		<div class="phb" id="p6">
+		 <section>
+			<section>
+			<h2>Kalashtar feats</h2>
+			<p>The following feats are available to kalashtar characters.</p>
+			<h6 style="break-after:avoid;">1st level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Dream Warden
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				The spirit within you never sleeps, and it lets no other in. You gain a +1 circumstance bonus on saving throws against possession and sleep effects. If you roll a success on a saving throw against a possession or sleep effect, you get a critical success instead.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Emotional Partitions
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				Daily meditation has built walls in your mind that keep harmful emotions out. You gain a +1 circumstance bonus on saving throws against emotion effects. If you roll a success on a saving throw against an emotion effect, you get a critical success instead.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Kalashtar Lore
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				Your elders taught you the history of your people and the ways of the mind. You gain the trained proficiency rank in Diplomacy and Occultism. If you would automatically become trained in one of those skills (from your background or class, for example), you instead become trained in a skill of your choice. You also gain the Additional Lore general feat for Dal Quor Lore.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div class="column-break"></div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Light of the Path <S1A></S1A>
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Concentrate</div>
+				<div class="tag">Kalashtar</div>
+				<div class="tag">Light</div>
+			  </div>
+			  <div class="rule">
+				You let the Great Light shine through you. Your body sheds bright light in a 20-foot emanation (and dim light for the next 20 feet). The light can be any color, and it often matches that of your lineage. It goes out when you take this action again or fall unconscious.<br><br>If something would activate your glowing eyes while this light is active, the radius of the bright light and of the dim light each increase by 10 feet until the start of your next turn. This isn’t cumulative.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Lineage Memory <SRA></SRA>
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Concentrate</div>
+				<div class="tag">Kalashtar</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per hour</div>
+				<div class="rule trigger">You attempt a skill check requiring 3 actions or fewer</div>
+			  </div>
+			  <div class="rule">
+				The spirit you carry has lived through every member of your lineage, and for a moment you remember what one of them knew. You gain a +2 status bonus on the triggering skill check.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Mental Sustenance
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				Like the hermits of Adar, you let your mind sustain your body. You need only a single serving of food and water each week to avoid starvation or dehydration. You can hold your breath for an additional 5 rounds before running out of air.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Mindspeech
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				Your mind speaks where your voice does not. You gain touch telepathy, allowing you to communicate silently and mentally with any creature you’re touching, as long as you share a language. In addition, you can cast <em>mindlink</em> once per day as a 1st-rank innate occult spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Open Mind
+			  <div class="label">FEAT 1</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				Your two natures work as one, and power answers. Choose one cantrip from the occult spell list. You can cast it as an occult innate spell at will. A cantrip is heightened to a spell rank equal to half your level rounded up. You can use your Wisdom modifier instead of Charisma for this spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kalashtar -->
+
+		<!-- Kalashtar -->
+		<div class="phb" id="p7">
+		 <section>
+			<section>
+			<h6 style="break-after:avoid;">5th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Distant Voice
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Mindspeech</div>
+			  </div>
+			  <div class="rule">
+				Your thoughts no longer need a touch to reach your friends. Your telepathy gains a range of 30 feet, but only with allies you can see. You must still touch anyone else to communicate this way, and you must share a language with your target.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Empathic Calm
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				Your inner peace spreads to those around you. Once per day, you can cast either <em>calm</em> or <em>sanctuary</em> as an innate occult spell, heightened to half your level rounded up. You can use your Wisdom modifier instead of Charisma for this spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Shared Resolve <SRA></SRA>
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+				<div class="tag">Mental</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per minute</div>
+				<div class="rule trigger">An ally you can see within 30 feet is about to attempt a saving throw against a mental effect</div>
+			  </div>
+			  <div class="rule">
+				You open your mind and lend your ally the strength of two spirits. The ally gains a +2 status bonus to the triggering saving throw.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Unlock Secret
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Open Mind</div>
+			  </div>
+			  <div class="rule">
+				The spirit within you yields one of its secrets. Choose a 1st-rank occult spell, either a common spell or another to which you have access. You can cast that spell once per day as an innate occult spell. You can use your Wisdom modifier instead of Charisma for this spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Well of Potential <S1A></S1A>
+			  <div class="label">FEAT 5</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+				<div class="rule prereq">focus pool, at least one innate spell from a kalashtar heritage or ancestry feat that shares a tradition with at least one of your focus spells</div>
+			  </div>
+			  <div class="rule">
+				Behind your mind stands another, older and deeper. You regain 1 Focus Point, up to your usual maximum.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div class="column-break"></div>
+			<h6 style="break-after:avoid;">9th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Fortified Mind
+			  <div class="label">FEAT 9</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="rule">
+				To sway you, an enemy must sway two spirits at once. When you would gain the fascinated or stupefied condition, you can attempt a DC 17 flat check. On a success, you don’t gain the condition.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Telekinetic Slip <SRA></SRA>
+			  <div class="label">FEAT 9</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+				<div class="rule trigger">Your turn begins, and you’re grabbed or restrained</div>
+			  </div>
+			  <div class="rule">
+				A thin shell of telekinetic force pushes out from your skin and loosens your enemy’s grip. You gain a +2 status bonus to checks to Escape from whatever has you grabbed or restrained. The bonus lasts until you’re no longer grabbed or restrained, or until you fall unconscious.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Transcendent Realization
+			  <div class="label">FEAT 9</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Unlock Secret</div>
+			  </div>
+			  <div class="rule">
+				You remember what your quori spirit could do before its exile. Choose a 3rd-rank occult spell, either a common spell or another to which you have access. You can choose a lower-rank spell heightened to 3rd rank. You can cast that spell once per day as an innate occult spell. You can use your Wisdom modifier instead of Charisma for this spell.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kalashtar -->
+
+		<!-- Kalashtar -->
+		<div class="phb" id="p8">
+		 <section>
+			<section>
+			<h6 style="break-after:avoid;">13th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Dream Guide
+			  <div class="label">FEAT 13</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Transcendent Realization</div>
+			  </div>
+			  <div class="rule">
+				You have never dreamed, but you can light the way for those who do. You can cast <em>dreaming potential</em> once per day as an innate occult spell, but you can’t target yourself. While the target dreams, you stand guard: it can’t be affected by other dream effects.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Kalashtar Revivification <S0A></S0A>
+			  <div class="label">FEAT 13</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+				<div class="rule trigger">You have the dying condition and are about to attempt a recovery check</div>
+			  </div>
+			  <div class="rule">
+				You can use this feat even if you’re otherwise unable to act. The spirit within you refuses to let you fall. You’re restored to 1 Hit Point, lose the dying and unconscious conditions, and can act normally on this turn. You gain or increase the wounded condition as normal for losing the dying condition.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div class="column-break"></div>
+			<h6 style="break-after:avoid;">17th level</h6>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Bend Space
+			  <div class="label">FEAT 17</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag uncommon">Uncommon</div>
+				<div class="tag">Kalashtar</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule prereq">Transcendent Realization</div>
+			  </div>
+			  <div class="rule">
+				Your ancestors crossed from one world to another by will alone. You can cast <em>teleport</em> as an innate occult spell. You can use your Wisdom modifier instead of Charisma for this spell. You don’t need to touch creatures to target them with this spell, as long as they’re in range of your empathic sense.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<div style="break-inside:avoid;">
+			<h4>
+			  Cleansing Light <S2A></S2A>
+			  <div class="label">FEAT 17</div>
+			</h4>
+			<section>
+			  <div class="taglist">
+				<div class="tag">Concentrate</div>
+				<div class="tag">Kalashtar</div>
+				<div class="tag">Light</div>
+				<div class="tag">Occult</div>
+			  </div>
+			  <div class="reqbox">
+				<div class="rule freq">once per day</div>
+			  </div>
+			  <div class="rule">
+				For one breath, il-Yannah shines through you. You and all allies in a 20-foot emanation each benefit from your choice of <em>clear mind</em> or <em>sound body</em>, heightened to half your level rounded up. You can use your Wisdom modifier instead of Charisma for these spells. All enemies within the emanation are dazzled until the end of your next turn.
+			  </div>
+			</section>
+			<br/>
+			</div>
+			<p style="font-size:.8em;text-align:left;">Rules adapted and reworded from <em>Pathfinder Lost Omens Impossible Lands</em>, pages 40–45, with Remaster terms. © Paizo Inc. Eberron and the kalashtar are © Wizards of the Coast. Unofficial fan content, not published or endorsed by either company.</p>
+			<section>
+				<div class="pageNumber auto"></div>
+			</section>
+			</section>
+		 </section>
+		</div>
+		<!-- Kalashtar -->
+      </div>
+   </body>
+</html>
